@@ -250,6 +250,7 @@ Recognition](http://nlp.stanford.edu/~socherr/pa4_ner.pdf) [zip](http://nlp.stan
 22.  [visualqa.org](http://www.visualqa.org/)
 23.  [www.mpi-inf.mpg.de/departments/computer-vision...](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/)
 24.  [Deep Learning News](http://news.startup.ml/)
+25.  [BotsTest](https://botstest.com/)：具身智能资源目录，可查找机器人深度学习与[视觉-语言-动作模型](https://botstest.com/category/models/vla/)。
 
 ### 数据集
 
